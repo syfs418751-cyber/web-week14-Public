@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>방명록 · 주걸의 개인 방명록</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/load-config.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/guestbook.js" defer></script>
+  </head>
+  <body data-page="guestbook">
+    <header class="site-header">
+      <nav class="nav container" aria-label="주 메뉴">
+        <a class="brand" href="index.html">주걸<span>.dev</span></a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="메뉴 열기"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="index.html" data-nav="home" data-i18n="navHome">홈</a>
+          <a href="about.html" data-nav="about" data-i18n="navAbout">자기소개</a>
+          <a
+            href="guestbook.html"
+            data-nav="guestbook"
+            data-i18n="navGuestbook"
+            >방명록</a
+          >
+          <button class="nav-btn" id="langToggle" type="button">EN</button>
+          <button class="nav-btn" id="themeToggle" type="button" aria-label="테마 전환">
+            🌙
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <p class="eyebrow">Guestbook CRUD</p>
+        <h1>방명록</h1>
+        <p id="config-status" role="status">config.json 을 확인하는 중...</p>
+
+        <form id="entry-form" class="form-grid">
+          <div>
+            <label for="name">별명</label>
+            <input
+              id="name"
+              name="name"
+              maxlength="30"
+              placeholder="이름 또는 닉네임"
+              required
+            />
+          </div>
+          <div>
+            <label for="message">메시지</label>
+            <textarea
+              id="message"
+              name="message"
+              maxlength="500"
+              rows="4"
+              placeholder="남기고 싶은 말을 입력하세요."
+              required
+            ></textarea>
+          </div>
+          <div>
+            <button class="btn primary" id="save" type="submit" disabled>저장</button>
+          </div>
+        </form>
+
+        <p id="status" class="status" role="status"></p>
+      </section>
+
+      <section class="card" style="margin-top: 16px">
+        <h2>목록 / 번호 조회</h2>
+        <div class="toolbar">
+          <input
+            id="find-id"
+            type="text"
+            inputmode="numeric"
+            placeholder="글 번호(id)를 입력하세요"
+          />
+          <button class="btn primary" id="btn-find" type="button" disabled>조회</button>
+          <button class="btn ghost" id="btn-load-all" type="button" disabled>
+            전체 목록 불러오기
+          </button>
+        </div>
+        <div id="list-area" class="list" aria-live="polite"></div>
+      </section>
+
+      <section id="edit-form-wrap" class="edit-panel hidden">
+        <h3>글 수정</h3>
+        <input id="edit-id" type="hidden" />
+        <div class="form-grid">
+          <div>
+            <label for="edit-name">이름</label>
+            <input id="edit-name" maxlength="30" />
+          </div>
+          <div>
+            <label for="edit-message">메시지</label>
+            <textarea id="edit-message" rows="4" maxlength="500"></textarea>
+          </div>
+          <div class="actions">
+            <button class="btn primary" id="btn-update" type="button" disabled>
+              수정 저장
+            </button>
+            <button class="btn danger" id="btn-delete" type="button" disabled>
+              삭제
+            </button>
+            <button class="btn ghost" id="btn-cancel-edit" type="button">
+              취소
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container" data-i18n="footerText">
+        © 2026 주걸 · Web Week 14 Personal Guestbook
+      </div>
+    </footer>
+  </body>
+</html>

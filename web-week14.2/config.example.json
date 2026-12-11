@@ -1,0 +1,5 @@
+{
+  "API_BASE_URL": "https://YOUR-PROJECT.supabase.co",
+  "API_PUBLIC_KEY": "YOUR_SUPABASE_PUBLISHABLE_KEY",
+  "BOOK_ID": "zhoujie"
+}

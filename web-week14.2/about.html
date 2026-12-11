@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>자기소개 · 주걸의 개인 방명록</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body data-page="about">
+    <header class="site-header">
+      <nav class="nav container" aria-label="주 메뉴">
+        <a class="brand" href="index.html">주걸<span>.dev</span></a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="메뉴 열기"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="index.html" data-nav="home" data-i18n="navHome">홈</a>
+          <a href="about.html" data-nav="about" data-i18n="navAbout">자기소개</a>
+          <a
+            href="guestbook.html"
+            data-nav="guestbook"
+            data-i18n="navGuestbook"
+            >방명록</a
+          >
+          <button class="nav-btn" id="langToggle" type="button">EN</button>
+          <button class="nav-btn" id="themeToggle" type="button" aria-label="테마 전환">
+            🌙
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <p class="eyebrow" data-i18n="navAbout">자기소개</p>
+        <h1 data-i18n="aboutTitle">자기소개</h1>
+        <p data-i18n="aboutIntro">
+          안녕하세요. 저는 주걸입니다. 이 사이트는 웹 프로그래밍 기말 과제로 만든 개인 방명록 웹사이트입니다.
+        </p>
+
+        <ul class="profile-list">
+          <li>
+            <strong data-i18n="aboutName">이름</strong>
+            <span>주걸</span>
+          </li>
+          <li>
+            <strong data-i18n="aboutNickname">닉네임</strong>
+            <span>주걸</span>
+          </li>
+          <li>
+            <strong data-i18n="aboutRole">역할</strong>
+            <span data-i18n="aboutRoleValue">웹 프로그래밍 수강생</span>
+          </li>
+          <li>
+            <strong data-i18n="aboutInterest">관심사</strong>
+            <span data-i18n="aboutInterestValue">웹 개발, 게임, 한국 생활</span>
+          </li>
+        </ul>
+
+        <p style="margin-top: 18px" data-i18n="aboutEdit">
+          이 내용은 원하는 대로 수정할 수 있습니다.
+        </p>
+
+        <div class="actions">
+          <a class="btn primary" href="guestbook.html" data-i18n="goGuestbook">
+            방명록 작성하기
+          </a>
+          <a class="btn ghost" href="index.html" data-i18n="navHome">홈으로</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container" data-i18n="footerText">
+        © 2026 주걸 · Web Week 14 Personal Guestbook
+      </div>
+    </footer>
+  </body>
+</html>
