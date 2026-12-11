@@ -2,8 +2,8 @@
 
 ## 공개 주소
 
-- GitHub 저장소: `https://github.com/YOUR_GITHUB_ID/web-week14`
-- GitHub Pages: `https://YOUR_GITHUB_ID.github.io/web-week14/`
+- GitHub 저장소: `https://github.com/syfs418751-cyber/web-week14-Public`
+- GitHub Pages: `https://syfs418751-cyber.github.io/web-week14-Public/`
 
 > `YOUR_GITHUB_ID`를 본인의 GitHub 아이디로 변경한 뒤, 제출 화면에 두 줄로 붙여 넣으세요.
 
